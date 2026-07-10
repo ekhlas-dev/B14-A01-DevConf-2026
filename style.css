@@ -8,7 +8,7 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: 15px 4%;
-  background-color: #FFFFFF;
+  background-color: #ffffff;
 }
 nav ul {
   display: flex;
@@ -17,15 +17,48 @@ nav ul {
   font-size: 17px;
   /* font-weight: bold; */
 }
-nav ul a{
-    color: #575757;
-    text-decoration: none;
+nav ul a {
+  color: #575757;
+  text-decoration: none;
 }
 
-.btn button{
-    padding: 10px 15px;
-    border: none;
-    background-color: #1D4ED8;
-    border-radius: 8px;
-    font-size: 15px;
+.btn-common {
+  padding: 10px 15px;
+  border: none;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+/* banner section start hare */
+
+.banner-container {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.50)),
+    url("./assets/banner.jpg");
+
+  height: 650px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.banner-content {
+  text-align: center;
+  color: #ffffff;
+}
+.banner-content h1 {
+  margin-bottom: 15px;
+  font-size: 55px;
+  font-weight: bold;
+}
+.banner-content button {
+  position: absolute;
+  bottom: 40px;
+  left: 47%;
+  padding: 15px 30px;
+  font-weight: bold;
 }
