@@ -91,6 +91,11 @@ nav ul a {
 }
 .speakers-details {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: .3s;
+}
+.speakers-details:hover {
+  transform: translateY(-8px);
+  /* box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); */
 }
 .speakers-details div {
   padding: 20px;
@@ -105,4 +110,68 @@ nav ul a {
 .speakers-details div h3 {
   padding: 8px 0;
   font-size: 25px;
+}
+/* AI section */
+.testimonial-section {
+  padding: 100px 4%;
+  background: #f8fafc;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title h2 {
+  font-size: 48px;
+  color: #111827;
+}
+
+.section-title p {
+  color: #6b7280;
+  margin-top: 10px;
+}
+
+.testimonial-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 35px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.testimonial-card p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.testimonial-card h3 {
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.testimonial-card span {
+  color: #2563eb;
+  font-size: 14px;
 }
