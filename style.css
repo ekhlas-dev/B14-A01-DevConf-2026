@@ -404,11 +404,22 @@ nav ul a {
 }
 
 .social-links a {
-  color: #cbd5e1;
   text-decoration: none;
   transition: 0.3s;
 }
 
 .social-links a:hover {
   color: #2563eb;
+}
+
+.social-links a{
+    text-decoration: none;
+    color: #f8fafc;
+    font-size: 18px;
+    margin-right: 20px;
+}
+
+.social-links a i{
+    margin-right: 5px;
+    color: #0A66C2; 
 }
