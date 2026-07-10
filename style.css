@@ -29,13 +29,14 @@ nav ul a {
   color: #ffffff;
   border-radius: 8px;
   font-size: 15px;
+  cursor: pointer;
 }
 
 /* banner section start hare */
 
 .banner-container {
   background-image:
-    linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.50)),
+    linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5)),
     url("./assets/banner.jpg");
 
   height: 650px;
@@ -61,4 +62,47 @@ nav ul a {
   left: 47%;
   padding: 15px 30px;
   font-weight: bold;
+}
+
+/* meet speakers section */
+
+.card {
+  padding: 70px 4%;
+}
+.card h1 {
+  text-align: center;
+}
+.speakers-section {
+  margin-top: 50px;
+  background-color: rgba(255, 255, 255, 1);
+}
+.speakers-section div {
+  border-radius: 15px;
+}
+.speakers-section img {
+  width: 100%;
+  border-top-right-radius: 15px;
+  border-top-left-radius: 15px;
+}
+.card .speakers-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+.speakers-details {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.speakers-details div {
+  padding: 20px;
+}
+#title {
+  color: #1d4ed8;
+  font-weight: bold;
+}
+.speakers-details div p {
+  color: #575757;
+}
+.speakers-details div h3 {
+  padding: 8px 0;
+  font-size: 25px;
 }
